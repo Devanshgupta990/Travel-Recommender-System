@@ -3,6 +3,7 @@ import pandas as pd
 import os
 import joblib
 import base64
+import numpy as np
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
@@ -65,20 +66,16 @@ def add_bg(image_file):
         }}
         </style>
         """
-
         st.markdown(css, unsafe_allow_html=True)
 
 
-# Call background
 add_bg("imageee.png")
-
 
 # -----------------------------
 # CONFIG
 # -----------------------------
 DATA_PATH = "Expanded_Indian_Travel_Dataset_Updated.csv"
 MODEL_PATH = "tfidf_model.joblib"
-
 
 # -----------------------------
 # LOAD DATA
@@ -88,7 +85,6 @@ def load_data(path=DATA_PATH):
     df = pd.read_csv(path)
     df.fillna("", inplace=True)
 
-    # Combined text for TF-IDF
     df["combined_text"] = (
         df["Destination Name"].astype(str) + " " +
         df["State"].astype(str) + " " +
@@ -101,9 +97,7 @@ def load_data(path=DATA_PATH):
     )
     return df
 
-
 df = load_data()
-
 
 # -----------------------------
 # TF-IDF MODEL
@@ -118,14 +112,12 @@ def build_or_load_tfidf(df, model_path=MODEL_PATH):
     joblib.dump((vec, X), model_path)
     return vec, X
 
-
 vectorizer, X_matrix = build_or_load_tfidf(df)
 
-
 # -----------------------------
-# RECOMMENDER FUNCTION
+# MMR-BASED DIVERSE RECOMMENDER
 # -----------------------------
-def get_top_k_recs(query, k=5):
+def get_top_k_recs(query, k=5, lambda_param=0.75):
     if not query.strip():
         return pd.DataFrame()
 
@@ -135,8 +127,38 @@ def get_top_k_recs(query, k=5):
     df_scores = df.copy()
     df_scores["score"] = sims
 
-    return df_scores.sort_values("score", ascending=False).head(k).reset_index(drop=True)
+    indices = list(df_scores.sort_values("score", ascending=False).index)
 
+    if len(indices) == 0:
+        return pd.DataFrame()
+
+    selected = [indices[0]]  # best match
+    dense_matrix = X_matrix.toarray()
+
+    for _ in range(1, k):
+        remaining = list(set(indices) - set(selected))
+        mmr_scores = []
+
+        for idx in remaining:
+            relevance = sims[idx]
+
+            diversity = max([
+                cosine_similarity(
+                    dense_matrix[idx].reshape(1, -1),
+                    dense_matrix[s].reshape(1, -1)
+                )[0][0] for s in selected
+            ])
+
+            mmr = lambda_param * relevance - (1 - lambda_param) * diversity
+            mmr_scores.append((idx, mmr))
+
+        next_idx = sorted(mmr_scores, key=lambda x: x[1], reverse=True)[0][0]
+        selected.append(next_idx)
+
+        if len(selected) >= k:
+            break
+
+    return df.loc[selected].reset_index(drop=True)
 
 # -----------------------------
 # SESSION STATES
@@ -150,9 +172,8 @@ if "results" not in st.session_state:
 if "selected_place" not in st.session_state:
     st.session_state.selected_place = None
 
-
 # -----------------------------
-# HOME PAGE (UI UPDATED)
+# HOME PAGE
 # -----------------------------
 def show_home():
     st.markdown("<h1 class='title-style'>🧭 Travel Place Recommender</h1>", unsafe_allow_html=True)
@@ -161,7 +182,6 @@ def show_home():
 
     query = st.text_area("✍️ Describe your ideal place:", height=140, key="input_desc")
 
-    # ⭐ Center Button
     st.markdown("<div class='center-btn'>", unsafe_allow_html=True)
     if st.button("🔍 Get Recommendations"):
         if query.strip() == "":
@@ -172,14 +192,12 @@ def show_home():
             st.session_state.page = "results"
     st.markdown("</div>", unsafe_allow_html=True)
 
-    # ⭐ Examples — Bigger, bold, clean
     st.markdown("<p class='examples-title'>Examples:</p>", unsafe_allow_html=True)
     st.markdown("<p class='example-item'>• beach, nightlife, budget</p>", unsafe_allow_html=True)
     st.markdown("<p class='example-item'>• historical temples, architecture</p>", unsafe_allow_html=True)
     st.markdown("<p class='example-item'>• hill station, waterfalls, cold weather</p>", unsafe_allow_html=True)
 
     st.markdown("</div>", unsafe_allow_html=True)
-
 
 # -----------------------------
 # RESULTS PAGE
@@ -222,7 +240,6 @@ def show_results():
 
     if st.button("⬅ Back"):
         st.session_state.page = "home"
-
 
 # -----------------------------
 # DETAIL PAGE
@@ -268,7 +285,6 @@ def show_detail():
 
     if st.button("🔄 New Search"):
         st.session_state.page = "home"
-
 
 # -----------------------------
 # ROUTER
