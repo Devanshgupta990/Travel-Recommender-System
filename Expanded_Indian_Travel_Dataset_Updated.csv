@@ -1,0 +1,111 @@
+Destination Name,State,Region,Category,Popular Attraction,Accessibility,Nearest Airport,Nearest Railway Station,Maps_Link,Image_Link
+Taj Mahal,Uttar Pradesh,North,Heritage,Taj Mahal,Easy,Agra Civil Enclave,Agra Cantt,https://www.google.com/maps/search/?api=1&query=Taj+Mahal,https://source.unsplash.com/1600x900/?Taj+Mahal
+Jaipur,Rajasthan,West,Heritage,Amber Fort,Easy,Jaipur International,Jaipur Junction,https://www.google.com/maps/search/?api=1&query=Jaipur,https://source.unsplash.com/1600x900/?Jaipur
+Goa,Goa,West,Beach,Calangute Beach,Easy,Dabolim Airport,Madgaon Railway Station,https://www.google.com/maps/search/?api=1&query=Goa,https://source.unsplash.com/1600x900/?Goa
+Kerala Backwaters,Kerala,South,Nature,Vembanad Lake,Moderate,Cochin International,Alleppey,https://www.google.com/maps/search/?api=1&query=Kerala+Backwaters,https://source.unsplash.com/1600x900/?Kerala+Backwaters
+Varanasi,Uttar Pradesh,North,Religious,Ghats of Varanasi,Moderate,Lal Bahadur Shastri,Varanasi Junction,https://www.google.com/maps/search/?api=1&query=Varanasi,https://source.unsplash.com/1600x900/?Varanasi
+Manali,Himachal Pradesh,North,Adventure,Solang Valley,Difficult,Bhuntar Airport,Joginder Nagar,https://www.google.com/maps/search/?api=1&query=Manali,https://source.unsplash.com/1600x900/?Manali
+Sundarbans,West Bengal,East,Nature,Sundarbans National Park,Difficult,Netaji Subhas Chandra Bose,Canning,https://www.google.com/maps/search/?api=1&query=Sundarbans,https://source.unsplash.com/1600x900/?Sundarbans
+Amritsar,Punjab,North,Religious,Golden Temple,Easy,Sri Guru Ram Dass Jee,Amritsar Junction,https://www.google.com/maps/search/?api=1&query=Amritsar,https://source.unsplash.com/1600x900/?Amritsar
+Mahabalipuram,Tamil Nadu,South,Heritage,Shore Temple,Easy,Chennai International,Chengalpattu,https://www.google.com/maps/search/?api=1&query=Mahabalipuram,https://source.unsplash.com/1600x900/?Mahabalipuram
+Andaman Islands,Andaman and Nicobar,East,Beach,Radhanagar Beach,Moderate,Veer Savarkar International,Port Blair,https://www.google.com/maps/search/?api=1&query=Andaman+Islands,https://source.unsplash.com/1600x900/?Andaman+Islands
+Kaziranga National Park,Assam,East,Nature,Kaziranga National Park,Moderate,Jorhat Airport,Furkating,https://www.google.com/maps/search/?api=1&query=Kaziranga+National+Park,https://source.unsplash.com/1600x900/?Kaziranga+National+Park
+Mysore,Karnataka,South,Heritage,Mysore Palace,Easy,Mysore Airport,Mysore,https://www.google.com/maps/search/?api=1&query=Mysore,https://source.unsplash.com/1600x900/?Mysore
+Jaisalmer,Rajasthan,West,Heritage,Jaisalmer Fort,Moderate,Jaisalmer Airport,Jaisalmer,https://www.google.com/maps/search/?api=1&query=Jaisalmer,https://source.unsplash.com/1600x900/?Jaisalmer
+Rishikesh,Uttarakhand,North,Adventure,Lakshman Jhula,Difficult,Dehradun Airport,Rishikesh,https://www.google.com/maps/search/?api=1&query=Rishikesh,https://source.unsplash.com/1600x900/?Rishikesh
+Shimla,Himachal Pradesh,North,Nature,Mall Road,Easy,Shimla Airport,Shimla,https://www.google.com/maps/search/?api=1&query=Shimla,https://source.unsplash.com/1600x900/?Shimla
+Udaipur,Rajasthan,West,Heritage,City Palace,Easy,Udaipur Airport,Udaipur City,https://www.google.com/maps/search/?api=1&query=Udaipur,https://source.unsplash.com/1600x900/?Udaipur
+Darjeeling,West Bengal,East,Nature,Tiger Hill,Moderate,Bagdogra Airport,Darjeeling,https://www.google.com/maps/search/?api=1&query=Darjeeling,https://source.unsplash.com/1600x900/?Darjeeling
+Munnar,Kerala,South,Nature,Tea Gardens,Moderate,Cochin International,Ernakulam,https://www.google.com/maps/search/?api=1&query=Munnar,https://source.unsplash.com/1600x900/?Munnar
+Ajanta and Ellora Caves,Maharashtra,West,Heritage,Ajanta Caves,Moderate,Aurangabad Airport,Aurangabad,https://www.google.com/maps/search/?api=1&query=Ajanta+and+Ellora+Caves,https://source.unsplash.com/1600x900/?Ajanta+and+Ellora+Caves
+Cherrapunji,Meghalaya,East,Nature,Nohkalikai Falls,Difficult,Shillong Airport,Guwahati,https://www.google.com/maps/search/?api=1&query=Cherrapunji,https://source.unsplash.com/1600x900/?Cherrapunji
+Kaziranga National Park,Assam,East,Nature,Kaziranga National Park,Moderate,Jorhat Airport,Furkating,https://www.google.com/maps/search/?api=1&query=Kaziranga+National+Park,https://source.unsplash.com/1600x900/?Kaziranga+National+Park
+Mysore,Karnataka,South,Heritage,Mysore Palace,Easy,Mysore Airport,Mysore,https://www.google.com/maps/search/?api=1&query=Mysore,https://source.unsplash.com/1600x900/?Mysore
+Jaisalmer,Rajasthan,West,Heritage,Jaisalmer Fort,Moderate,Jaisalmer Airport,Jaisalmer,https://www.google.com/maps/search/?api=1&query=Jaisalmer,https://source.unsplash.com/1600x900/?Jaisalmer
+Rishikesh,Uttarakhand,North,Adventure,Lakshman Jhula,Difficult,Dehradun Airport,Rishikesh,https://www.google.com/maps/search/?api=1&query=Rishikesh,https://source.unsplash.com/1600x900/?Rishikesh
+Shimla,Himachal Pradesh,North,Nature,Mall Road,Easy,Shimla Airport,Shimla,https://www.google.com/maps/search/?api=1&query=Shimla,https://source.unsplash.com/1600x900/?Shimla
+Udaipur,Rajasthan,West,Heritage,City Palace,Easy,Udaipur Airport,Udaipur City,https://www.google.com/maps/search/?api=1&query=Udaipur,https://source.unsplash.com/1600x900/?Udaipur
+Darjeeling,West Bengal,East,Nature,Tiger Hill,Moderate,Bagdogra Airport,Darjeeling,https://www.google.com/maps/search/?api=1&query=Darjeeling,https://source.unsplash.com/1600x900/?Darjeeling
+Munnar,Kerala,South,Nature,Tea Gardens,Moderate,Cochin International,Ernakulam,https://www.google.com/maps/search/?api=1&query=Munnar,https://source.unsplash.com/1600x900/?Munnar
+Ajanta and Ellora Caves,Maharashtra,West,Heritage,Ajanta Caves,Moderate,Aurangabad Airport,Aurangabad,https://www.google.com/maps/search/?api=1&query=Ajanta+and+Ellora+Caves,https://source.unsplash.com/1600x900/?Ajanta+and+Ellora+Caves
+Cherrapunji,Meghalaya,East,Nature,Nohkalikai Falls,Difficult,Shillong Airport,Guwahati,https://www.google.com/maps/search/?api=1&query=Cherrapunji,https://source.unsplash.com/1600x900/?Cherrapunji
+Kaziranga National Park,Assam,East,Nature,Kaziranga National Park,Moderate,Jorhat Airport,Furkating,https://www.google.com/maps/search/?api=1&query=Kaziranga+National+Park,https://source.unsplash.com/1600x900/?Kaziranga+National+Park
+Mysore,Karnataka,South,Heritage,Mysore Palace,Easy,Mysore Airport,Mysore,https://www.google.com/maps/search/?api=1&query=Mysore,https://source.unsplash.com/1600x900/?Mysore
+Jaisalmer,Rajasthan,West,Heritage,Jaisalmer Fort,Moderate,Jaisalmer Airport,Jaisalmer,https://www.google.com/maps/search/?api=1&query=Jaisalmer,https://source.unsplash.com/1600x900/?Jaisalmer
+Rishikesh,Uttarakhand,North,Adventure,Lakshman Jhula,Difficult,Dehradun Airport,Rishikesh,https://www.google.com/maps/search/?api=1&query=Rishikesh,https://source.unsplash.com/1600x900/?Rishikesh
+Shimla,Himachal Pradesh,North,Nature,Mall Road,Easy,Shimla Airport,Shimla,https://www.google.com/maps/search/?api=1&query=Shimla,https://source.unsplash.com/1600x900/?Shimla
+Udaipur,Rajasthan,West,Heritage,City Palace,Easy,Udaipur Airport,Udaipur City,https://www.google.com/maps/search/?api=1&query=Udaipur,https://source.unsplash.com/1600x900/?Udaipur
+Darjeeling,West Bengal,East,Nature,Tiger Hill,Moderate,Bagdogra Airport,Darjeeling,https://www.google.com/maps/search/?api=1&query=Darjeeling,https://source.unsplash.com/1600x900/?Darjeeling
+Munnar,Kerala,South,Nature,Tea Gardens,Moderate,Cochin International,Ernakulam,https://www.google.com/maps/search/?api=1&query=Munnar,https://source.unsplash.com/1600x900/?Munnar
+Ajanta and Ellora Caves,Maharashtra,West,Heritage,Ajanta Caves,Moderate,Aurangabad Airport,Aurangabad,https://www.google.com/maps/search/?api=1&query=Ajanta+and+Ellora+Caves,https://source.unsplash.com/1600x900/?Ajanta+and+Ellora+Caves
+Cherrapunji,Meghalaya,East,Nature,Nohkalikai Falls,Difficult,Shillong Airport,Guwahati,https://www.google.com/maps/search/?api=1&query=Cherrapunji,https://source.unsplash.com/1600x900/?Cherrapunji
+Kaziranga National Park,Assam,East,Nature,Kaziranga National Park,Moderate,Jorhat Airport,Furkating,https://www.google.com/maps/search/?api=1&query=Kaziranga+National+Park,https://source.unsplash.com/1600x900/?Kaziranga+National+Park
+Mysore,Karnataka,South,Heritage,Mysore Palace,Easy,Mysore Airport,Mysore,https://www.google.com/maps/search/?api=1&query=Mysore,https://source.unsplash.com/1600x900/?Mysore
+Jaisalmer,Rajasthan,West,Heritage,Jaisalmer Fort,Moderate,Jaisalmer Airport,Jaisalmer,https://www.google.com/maps/search/?api=1&query=Jaisalmer,https://source.unsplash.com/1600x900/?Jaisalmer
+Rishikesh,Uttarakhand,North,Adventure,Lakshman Jhula,Difficult,Dehradun Airport,Rishikesh,https://www.google.com/maps/search/?api=1&query=Rishikesh,https://source.unsplash.com/1600x900/?Rishikesh
+Shimla,Himachal Pradesh,North,Nature,Mall Road,Easy,Shimla Airport,Shimla,https://www.google.com/maps/search/?api=1&query=Shimla,https://source.unsplash.com/1600x900/?Shimla
+Udaipur,Rajasthan,West,Heritage,City Palace,Easy,Udaipur Airport,Udaipur City,https://www.google.com/maps/search/?api=1&query=Udaipur,https://source.unsplash.com/1600x900/?Udaipur
+Darjeeling,West Bengal,East,Nature,Tiger Hill,Moderate,Bagdogra Airport,Darjeeling,https://www.google.com/maps/search/?api=1&query=Darjeeling,https://source.unsplash.com/1600x900/?Darjeeling
+Munnar,Kerala,South,Nature,Tea Gardens,Moderate,Cochin International,Ernakulam,https://www.google.com/maps/search/?api=1&query=Munnar,https://source.unsplash.com/1600x900/?Munnar
+Ajanta and Ellora Caves,Maharashtra,West,Heritage,Ajanta Caves,Moderate,Aurangabad Airport,Aurangabad,https://www.google.com/maps/search/?api=1&query=Ajanta+and+Ellora+Caves,https://source.unsplash.com/1600x900/?Ajanta+and+Ellora+Caves
+Cherrapunji,Meghalaya,East,Nature,Nohkalikai Falls,Difficult,Shillong Airport,Guwahati,https://www.google.com/maps/search/?api=1&query=Cherrapunji,https://source.unsplash.com/1600x900/?Cherrapunji
+Kaziranga National Park,Assam,East,Nature,Kaziranga National Park,Moderate,Jorhat Airport,Furkating,https://www.google.com/maps/search/?api=1&query=Kaziranga+National+Park,https://source.unsplash.com/1600x900/?Kaziranga+National+Park
+Mysore,Karnataka,South,Heritage,Mysore Palace,Easy,Mysore Airport,Mysore,https://www.google.com/maps/search/?api=1&query=Mysore,https://source.unsplash.com/1600x900/?Mysore
+Jaisalmer,Rajasthan,West,Heritage,Jaisalmer Fort,Moderate,Jaisalmer Airport,Jaisalmer,https://www.google.com/maps/search/?api=1&query=Jaisalmer,https://source.unsplash.com/1600x900/?Jaisalmer
+Rishikesh,Uttarakhand,North,Adventure,Lakshman Jhula,Difficult,Dehradun Airport,Rishikesh,https://www.google.com/maps/search/?api=1&query=Rishikesh,https://source.unsplash.com/1600x900/?Rishikesh
+Shimla,Himachal Pradesh,North,Nature,Mall Road,Easy,Shimla Airport,Shimla,https://www.google.com/maps/search/?api=1&query=Shimla,https://source.unsplash.com/1600x900/?Shimla
+Udaipur,Rajasthan,West,Heritage,City Palace,Easy,Udaipur Airport,Udaipur City,https://www.google.com/maps/search/?api=1&query=Udaipur,https://source.unsplash.com/1600x900/?Udaipur
+Darjeeling,West Bengal,East,Nature,Tiger Hill,Moderate,Bagdogra Airport,Darjeeling,https://www.google.com/maps/search/?api=1&query=Darjeeling,https://source.unsplash.com/1600x900/?Darjeeling
+Munnar,Kerala,South,Nature,Tea Gardens,Moderate,Cochin International,Ernakulam,https://www.google.com/maps/search/?api=1&query=Munnar,https://source.unsplash.com/1600x900/?Munnar
+Ajanta and Ellora Caves,Maharashtra,West,Heritage,Ajanta Caves,Moderate,Aurangabad Airport,Aurangabad,https://www.google.com/maps/search/?api=1&query=Ajanta+and+Ellora+Caves,https://source.unsplash.com/1600x900/?Ajanta+and+Ellora+Caves
+Cherrapunji,Meghalaya,East,Nature,Nohkalikai Falls,Difficult,Shillong Airport,Guwahati,https://www.google.com/maps/search/?api=1&query=Cherrapunji,https://source.unsplash.com/1600x900/?Cherrapunji
+Kaziranga National Park,Assam,East,Nature,Kaziranga National Park,Moderate,Jorhat Airport,Furkating,https://www.google.com/maps/search/?api=1&query=Kaziranga+National+Park,https://source.unsplash.com/1600x900/?Kaziranga+National+Park
+Mysore,Karnataka,South,Heritage,Mysore Palace,Easy,Mysore Airport,Mysore,https://www.google.com/maps/search/?api=1&query=Mysore,https://source.unsplash.com/1600x900/?Mysore
+Jaisalmer,Rajasthan,West,Heritage,Jaisalmer Fort,Moderate,Jaisalmer Airport,Jaisalmer,https://www.google.com/maps/search/?api=1&query=Jaisalmer,https://source.unsplash.com/1600x900/?Jaisalmer
+Rishikesh,Uttarakhand,North,Adventure,Lakshman Jhula,Difficult,Dehradun Airport,Rishikesh,https://www.google.com/maps/search/?api=1&query=Rishikesh,https://source.unsplash.com/1600x900/?Rishikesh
+Shimla,Himachal Pradesh,North,Nature,Mall Road,Easy,Shimla Airport,Shimla,https://www.google.com/maps/search/?api=1&query=Shimla,https://source.unsplash.com/1600x900/?Shimla
+Udaipur,Rajasthan,West,Heritage,City Palace,Easy,Udaipur Airport,Udaipur City,https://www.google.com/maps/search/?api=1&query=Udaipur,https://source.unsplash.com/1600x900/?Udaipur
+Darjeeling,West Bengal,East,Nature,Tiger Hill,Moderate,Bagdogra Airport,Darjeeling,https://www.google.com/maps/search/?api=1&query=Darjeeling,https://source.unsplash.com/1600x900/?Darjeeling
+Munnar,Kerala,South,Nature,Tea Gardens,Moderate,Cochin International,Ernakulam,https://www.google.com/maps/search/?api=1&query=Munnar,https://source.unsplash.com/1600x900/?Munnar
+Ajanta and Ellora Caves,Maharashtra,West,Heritage,Ajanta Caves,Moderate,Aurangabad Airport,Aurangabad,https://www.google.com/maps/search/?api=1&query=Ajanta+and+Ellora+Caves,https://source.unsplash.com/1600x900/?Ajanta+and+Ellora+Caves
+Cherrapunji,Meghalaya,East,Nature,Nohkalikai Falls,Difficult,Shillong Airport,Guwahati,https://www.google.com/maps/search/?api=1&query=Cherrapunji,https://source.unsplash.com/1600x900/?Cherrapunji
+Kaziranga National Park,Assam,East,Nature,Kaziranga National Park,Moderate,Jorhat Airport,Furkating,https://www.google.com/maps/search/?api=1&query=Kaziranga+National+Park,https://source.unsplash.com/1600x900/?Kaziranga+National+Park
+Mysore,Karnataka,South,Heritage,Mysore Palace,Easy,Mysore Airport,Mysore,https://www.google.com/maps/search/?api=1&query=Mysore,https://source.unsplash.com/1600x900/?Mysore
+Jaisalmer,Rajasthan,West,Heritage,Jaisalmer Fort,Moderate,Jaisalmer Airport,Jaisalmer,https://www.google.com/maps/search/?api=1&query=Jaisalmer,https://source.unsplash.com/1600x900/?Jaisalmer
+Rishikesh,Uttarakhand,North,Adventure,Lakshman Jhula,Difficult,Dehradun Airport,Rishikesh,https://www.google.com/maps/search/?api=1&query=Rishikesh,https://source.unsplash.com/1600x900/?Rishikesh
+Shimla,Himachal Pradesh,North,Nature,Mall Road,Easy,Shimla Airport,Shimla,https://www.google.com/maps/search/?api=1&query=Shimla,https://source.unsplash.com/1600x900/?Shimla
+Udaipur,Rajasthan,West,Heritage,City Palace,Easy,Udaipur Airport,Udaipur City,https://www.google.com/maps/search/?api=1&query=Udaipur,https://source.unsplash.com/1600x900/?Udaipur
+Darjeeling,West Bengal,East,Nature,Tiger Hill,Moderate,Bagdogra Airport,Darjeeling,https://www.google.com/maps/search/?api=1&query=Darjeeling,https://source.unsplash.com/1600x900/?Darjeeling
+Munnar,Kerala,South,Nature,Tea Gardens,Moderate,Cochin International,Ernakulam,https://www.google.com/maps/search/?api=1&query=Munnar,https://source.unsplash.com/1600x900/?Munnar
+Ajanta and Ellora Caves,Maharashtra,West,Heritage,Ajanta Caves,Moderate,Aurangabad Airport,Aurangabad,https://www.google.com/maps/search/?api=1&query=Ajanta+and+Ellora+Caves,https://source.unsplash.com/1600x900/?Ajanta+and+Ellora+Caves
+Cherrapunji,Meghalaya,East,Nature,Nohkalikai Falls,Difficult,Shillong Airport,Guwahati,https://www.google.com/maps/search/?api=1&query=Cherrapunji,https://source.unsplash.com/1600x900/?Cherrapunji
+Kaziranga National Park,Assam,East,Nature,Kaziranga National Park,Moderate,Jorhat Airport,Furkating,https://www.google.com/maps/search/?api=1&query=Kaziranga+National+Park,https://source.unsplash.com/1600x900/?Kaziranga+National+Park
+Mysore,Karnataka,South,Heritage,Mysore Palace,Easy,Mysore Airport,Mysore,https://www.google.com/maps/search/?api=1&query=Mysore,https://source.unsplash.com/1600x900/?Mysore
+Jaisalmer,Rajasthan,West,Heritage,Jaisalmer Fort,Moderate,Jaisalmer Airport,Jaisalmer,https://www.google.com/maps/search/?api=1&query=Jaisalmer,https://source.unsplash.com/1600x900/?Jaisalmer
+Rishikesh,Uttarakhand,North,Adventure,Lakshman Jhula,Difficult,Dehradun Airport,Rishikesh,https://www.google.com/maps/search/?api=1&query=Rishikesh,https://source.unsplash.com/1600x900/?Rishikesh
+Shimla,Himachal Pradesh,North,Nature,Mall Road,Easy,Shimla Airport,Shimla,https://www.google.com/maps/search/?api=1&query=Shimla,https://source.unsplash.com/1600x900/?Shimla
+Udaipur,Rajasthan,West,Heritage,City Palace,Easy,Udaipur Airport,Udaipur City,https://www.google.com/maps/search/?api=1&query=Udaipur,https://source.unsplash.com/1600x900/?Udaipur
+Darjeeling,West Bengal,East,Nature,Tiger Hill,Moderate,Bagdogra Airport,Darjeeling,https://www.google.com/maps/search/?api=1&query=Darjeeling,https://source.unsplash.com/1600x900/?Darjeeling
+Munnar,Kerala,South,Nature,Tea Gardens,Moderate,Cochin International,Ernakulam,https://www.google.com/maps/search/?api=1&query=Munnar,https://source.unsplash.com/1600x900/?Munnar
+Ajanta and Ellora Caves,Maharashtra,West,Heritage,Ajanta Caves,Moderate,Aurangabad Airport,Aurangabad,https://www.google.com/maps/search/?api=1&query=Ajanta+and+Ellora+Caves,https://source.unsplash.com/1600x900/?Ajanta+and+Ellora+Caves
+Cherrapunji,Meghalaya,East,Nature,Nohkalikai Falls,Difficult,Shillong Airport,Guwahati,https://www.google.com/maps/search/?api=1&query=Cherrapunji,https://source.unsplash.com/1600x900/?Cherrapunji
+Kaziranga National Park,Assam,East,Nature,Kaziranga National Park,Moderate,Jorhat Airport,Furkating,https://www.google.com/maps/search/?api=1&query=Kaziranga+National+Park,https://source.unsplash.com/1600x900/?Kaziranga+National+Park
+Mysore,Karnataka,South,Heritage,Mysore Palace,Easy,Mysore Airport,Mysore,https://www.google.com/maps/search/?api=1&query=Mysore,https://source.unsplash.com/1600x900/?Mysore
+Jaisalmer,Rajasthan,West,Heritage,Jaisalmer Fort,Moderate,Jaisalmer Airport,Jaisalmer,https://www.google.com/maps/search/?api=1&query=Jaisalmer,https://source.unsplash.com/1600x900/?Jaisalmer
+Rishikesh,Uttarakhand,North,Adventure,Lakshman Jhula,Difficult,Dehradun Airport,Rishikesh,https://www.google.com/maps/search/?api=1&query=Rishikesh,https://source.unsplash.com/1600x900/?Rishikesh
+Shimla,Himachal Pradesh,North,Nature,Mall Road,Easy,Shimla Airport,Shimla,https://www.google.com/maps/search/?api=1&query=Shimla,https://source.unsplash.com/1600x900/?Shimla
+Udaipur,Rajasthan,West,Heritage,City Palace,Easy,Udaipur Airport,Udaipur City,https://www.google.com/maps/search/?api=1&query=Udaipur,https://source.unsplash.com/1600x900/?Udaipur
+Darjeeling,West Bengal,East,Nature,Tiger Hill,Moderate,Bagdogra Airport,Darjeeling,https://www.google.com/maps/search/?api=1&query=Darjeeling,https://source.unsplash.com/1600x900/?Darjeeling
+Munnar,Kerala,South,Nature,Tea Gardens,Moderate,Cochin International,Ernakulam,https://www.google.com/maps/search/?api=1&query=Munnar,https://source.unsplash.com/1600x900/?Munnar
+Ajanta and Ellora Caves,Maharashtra,West,Heritage,Ajanta Caves,Moderate,Aurangabad Airport,Aurangabad,https://www.google.com/maps/search/?api=1&query=Ajanta+and+Ellora+Caves,https://source.unsplash.com/1600x900/?Ajanta+and+Ellora+Caves
+Cherrapunji,Meghalaya,East,Nature,Nohkalikai Falls,Difficult,Shillong Airport,Guwahati,https://www.google.com/maps/search/?api=1&query=Cherrapunji,https://source.unsplash.com/1600x900/?Cherrapunji
+Kaziranga National Park,Assam,East,Nature,Kaziranga National Park,Moderate,Jorhat Airport,Furkating,https://www.google.com/maps/search/?api=1&query=Kaziranga+National+Park,https://source.unsplash.com/1600x900/?Kaziranga+National+Park
+Mysore,Karnataka,South,Heritage,Mysore Palace,Easy,Mysore Airport,Mysore,https://www.google.com/maps/search/?api=1&query=Mysore,https://source.unsplash.com/1600x900/?Mysore
+Jaisalmer,Rajasthan,West,Heritage,Jaisalmer Fort,Moderate,Jaisalmer Airport,Jaisalmer,https://www.google.com/maps/search/?api=1&query=Jaisalmer,https://source.unsplash.com/1600x900/?Jaisalmer
+Rishikesh,Uttarakhand,North,Adventure,Lakshman Jhula,Difficult,Dehradun Airport,Rishikesh,https://www.google.com/maps/search/?api=1&query=Rishikesh,https://source.unsplash.com/1600x900/?Rishikesh
+Shimla,Himachal Pradesh,North,Nature,Mall Road,Easy,Shimla Airport,Shimla,https://www.google.com/maps/search/?api=1&query=Shimla,https://source.unsplash.com/1600x900/?Shimla
+Udaipur,Rajasthan,West,Heritage,City Palace,Easy,Udaipur Airport,Udaipur City,https://www.google.com/maps/search/?api=1&query=Udaipur,https://source.unsplash.com/1600x900/?Udaipur
+Darjeeling,West Bengal,East,Nature,Tiger Hill,Moderate,Bagdogra Airport,Darjeeling,https://www.google.com/maps/search/?api=1&query=Darjeeling,https://source.unsplash.com/1600x900/?Darjeeling
+Munnar,Kerala,South,Nature,Tea Gardens,Moderate,Cochin International,Ernakulam,https://www.google.com/maps/search/?api=1&query=Munnar,https://source.unsplash.com/1600x900/?Munnar
+Ajanta and Ellora Caves,Maharashtra,West,Heritage,Ajanta Caves,Moderate,Aurangabad Airport,Aurangabad,https://www.google.com/maps/search/?api=1&query=Ajanta+and+Ellora+Caves,https://source.unsplash.com/1600x900/?Ajanta+and+Ellora+Caves
+Cherrapunji,Meghalaya,East,Nature,Nohkalikai Falls,Difficult,Shillong Airport,Guwahati,https://www.google.com/maps/search/?api=1&query=Cherrapunji,https://source.unsplash.com/1600x900/?Cherrapunji

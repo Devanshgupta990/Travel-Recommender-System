@@ -1,0 +1,21 @@
+important commands of vs code
+
+to create an environment
+
+python -m venv venv if 
+
+
+To Activate an environment
+
+venv\Scripts\activate
+
+To install packages from requirements file
+
+pip install -r requirements.txt
+
+
+to run
+
+streamlit run coding.py
+
+  
